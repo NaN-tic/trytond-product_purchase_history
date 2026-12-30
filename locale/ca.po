@@ -17,3 +17,15 @@ msgstr "Historial de compres"
 msgctxt "view:purchase.line:"
 msgid "Purchase Lines"
 msgstr "Línies de compra"
+
+msgctxt "field:purchase.line,currency:"
+msgid "Currency"
+msgstr "Moneda"
+
+msgctxt "field:purchase.line,number:"
+msgid "Number"
+msgstr "Número"
+
+msgctxt "field:purchase.line,party:"
+msgid "Party"
+msgstr "Tercer"
